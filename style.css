@@ -1,0 +1,12 @@
+img{
+    width : 200px
+}
+
+#container{
+    display: flex;
+    justify-content: space-around;
+}
+
+.ahmer{
+    color: red;
+}
